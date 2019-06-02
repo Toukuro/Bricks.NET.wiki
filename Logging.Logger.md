@@ -7,8 +7,7 @@ BricksCore
 - <b>Logger</b>  
     - FormattedLogger
 ## コンストラクタ
-- [New()](Logging.Logger.New())
-- [New(LogAccessor)](Logging.Logger.New(LogAccessor))
+- [New](Logging.Logger.New)
 ## プロパティ
 - [OutputLogLevel](Logging.Logger.OutputLogLevel)
 - [Accessor](Logging.Logger.Accessor)
