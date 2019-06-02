@@ -9,14 +9,14 @@ BricksCore
 ## コンストラクタ
 - [New](Logging.Logger.New)
 ## プロパティ
-- [OutputLogLevel](Logging.Logger.OutputLogLevel)
-- [Accessor](Logging.Logger.Accessor)
+- [OutputLogLevel](Logging.Logger.OutputLogLevel) - ログ出力レベルの参照と設定
+- [Accessor](Logging.Logger.Accessor) - ログ出力オブジェクトの参照と設定
 ## メソッド
-- [Info](Logging.Logger.Info)
-- [Detail](Logging.Logger.Detail)
-- [Debug](Logging.Logger.Debug)
-- [Warning](Logging.Logger.Warning)
-- [Error](Logging.Logger.Error)
-- [Fatal](Logging.Logger.Fatal)
-- [Write](Logging.Logger.Write)
+- [Info](Logging.Logger.Info) - 「情報」レベルでの出力
+- [Detail](Logging.Logger.Detail) - 「詳細」レベルでの出力
+- [Debug](Logging.Logger.Debug) - 「デバッグ」レベルでの出力
+- [Warning](Logging.Logger.Warning) - 「警告」レベルでの出力
+- [Error](Logging.Logger.Error) - 「エラー」レベルでの出力
+- [Fatal](Logging.Logger.Fatal) - 「致命的エラー」レベルでの出力
+- [Write](Logging.Logger.Write) - 出力レベル指定による出力
 ## 参照
