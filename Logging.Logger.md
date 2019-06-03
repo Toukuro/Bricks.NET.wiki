@@ -1,11 +1,9 @@
-# Loggerクラス
+# Loggerクラス (BricksCore)
 ----
 ## 概要
-### コンポーネント
-BricksCore
-### クラス階層
+#### クラス階層
 - <b>Logger</b>  
-    - FormattedLogger
+    - [FormattedLogger](Logging.Logger.FormattedLogger)
 ## コンストラクタ
 - [New](Logging.Logger.New)
 ## プロパティ
