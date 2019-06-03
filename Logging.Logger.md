@@ -4,6 +4,16 @@
 このLoggerは、シンプルに指定したメッセージのみを出力する。
 OutputLogLevelプロパティにより、ログ出力レベルを指定することができ、指定したレベル以上のメッセージを出力する。
 
+設定可能な出力レベルは以下の通りで、列挙体OutputLevelEnumで定義している（括弧内は割り当て値）
+- All (0) - すべて出力
+- Debug (1) - デバッグ
+- Detail (2) - 詳細
+- Info (3) - 情報
+- Warning (4) - 警告
+- Error (5) - エラー
+- Fatal (6) - 致命的エラー
+- None (9) - 出力なし
+
 #### クラス階層
 - <b>Logger</b>  
     - [FormattedLogger](Logging.Logger.FormattedLogger)
@@ -25,3 +35,5 @@ OutputLogLevelプロパティにより、ログ出力レベルを指定するこ
 - [Write](Logging.Logger.Write) - 出力レベル指定による出力
 
 ## 参照
+- [OutputLogLevelEnum](Logging.OutputLogLevelEnum)
+- [LogAccessor](Logging.LogAccessor)
