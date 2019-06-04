@@ -1,5 +1,8 @@
 # Loggerクラス (BricksCore)
 ----
+## 定義
+    Public Class Logger
+
 ## 概要
 このLoggerは、シンプルに指定したメッセージのみを出力する。
 OutputLogLevelプロパティにより、ログ出力レベルを指定することができ、指定したレベル以上のメッセージを出力する。
@@ -22,7 +25,7 @@ OutputLogLevelプロパティにより、ログ出力レベルを指定するこ
 - [New](Logging.Logger.New)
 
 ## プロパティ
-- [OutputLogLevel](Logging.Logger.OutputLogLevel) - ログ出力レベルの参照と設定
+- [OutputLevel](Logging.Logger.OutputLevel) - ログ出力レベルの参照と設定
 - [Accessor](Logging.Logger.Accessor) - ログ出力オブジェクトの参照と設定
 
 ## メソッド
