@@ -38,5 +38,5 @@ OutputLogLevelプロパティにより、ログ出力レベルを指定するこ
 - [Write](Logging.Logger.Write) - 出力レベル指定による出力
 
 ## 参照
-- 列挙型：[OutputLogLevelEnum](Logging.OutputLogLevelEnum)
+- 列挙型：[OutputLevelEnum](Logging.OutputLevelEnum)
 - クラス：[LogAccessor](Logging.LogAccessor)
