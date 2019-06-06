@@ -14,9 +14,6 @@
     - [FileAccessor](Logging.FileAccessor)
     - [FormAccessor](Logging.FormAccessor)
 
-## コンストラクタ
-- [New](Logging.LogAccessor.New)
-
 ## メソッド
 - [Open](Logging.LogAccessor.Open) - 出力先デバイスをオープンする
 - [Close](Logging.LogAccessor.Close) - 出力先デバイスをクローズする
