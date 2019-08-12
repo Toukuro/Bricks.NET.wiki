@@ -1,6 +1,6 @@
 # Loggerクラス（BricksCore）
 ## 定義
-  Public Class Logger
+    Public Class Logger
 ## 説明
 このLoggerは、シンプルに指定したメッセージのみを出力する。
 OutputLogLevelプロパティにより、ログ出力レベルを指定することができ、指定したレベル以上のメッセージを出力する。
