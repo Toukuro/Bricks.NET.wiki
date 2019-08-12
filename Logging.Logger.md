@@ -17,18 +17,18 @@ OutputLogLevelプロパティにより、ログ出力レベルを指定するこ
 - <b>Logger</b>
 - [FormattedLogger](Logging.FormattedLogger)
 ## クラスメソッド
-[New](#New) - コンストラクタ
+- [New](#New) - コンストラクタ
 ## プロパティ
-[OutputLevel](#OutputLevel) - 出力レベルの参照と設定
-[Accessor](#Accessor) - アクセサの参照と設定
+- [OutputLevel](#OutputLevel) - 出力レベルの参照と設定
+- [Accessor](#Accessor) - アクセサの参照と設定
 ## メソッド
-[Info](#Info) - 「情報」レベルでの出力
+- [Info](#Info) - 「情報」レベルでの出力
 ## 参照
 ----
 # New コンストラクタ
 ## 定義
- Public Sub New()
- Public Sub New(iLogAccessor As LogAccessor)
+    Public Sub New()
+    Public Sub New(iLogAccessor As LogAccessor)
 ## パラメータ
 - iLogAccessor - ログ出力先となるアクセサを指定する
 ## 説明
@@ -39,20 +39,20 @@ OutputLogLevelプロパティにより、ログ出力レベルを指定するこ
 ----
 # OutputLevel プロパティ
 ## 定義
- Public Property OutputLevel As OutputLevelEnum = OutputLevelEnum.All
+    Public Property OutputLevel As OutputLevelEnum = OutputLevelEnum.All
 ## 説明
 ログ出力レベルの取得および設定を行う
 ----
 # Accessor プロパティ
 ## 定義
- Public Property Accessor As LogAccessor
+    Public Property Accessor As LogAccessor
 ## 説明
 ログ出力アクセサの取得および設定を行う
 ----
 # Info メソッド
 ## 定義
- Public Overridable Sub Info(iMsgFormat As String, ParamArray iData() As Object)
- Public Overridable Sub Info(iMessage As String, iException As Exception)
+    Public Overridable Sub Info(iMsgFormat As String, ParamArray iData() As Object)
+    Public Overridable Sub Info(iMessage As String, iException As Exception)
 ## パラメータ
 - iMsgFormat - ログメッセージ（データ埋め込み可能）
 - iMessage - ログメッセージ
