@@ -15,7 +15,7 @@ OutputLogLevelプロパティにより、ログ出力レベルを指定するこ
 - None (9) - 出力なし
 ## クラス階層
 - <b>Logger</b>
-- [FormattedLogger](Logging.FormattedLogger)
+    - [FormattedLogger](Logging.FormattedLogger)
 ## クラスメソッド
 - [New](#New) - コンストラクタ
 ## プロパティ
