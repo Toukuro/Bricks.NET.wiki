@@ -42,12 +42,14 @@ OutputLogLevelプロパティにより、ログ出力レベルを指定するこ
     Public Property OutputLevel As OutputLevelEnum = OutputLevelEnum.All
 ## 説明
 ログ出力レベルの取得および設定を行う
+
 ----
 # Accessor プロパティ
 ## 定義
     Public Property Accessor As LogAccessor
 ## 説明
 ログ出力アクセサの取得および設定を行う
+
 ----
 # Info メソッド
 ## 定義
