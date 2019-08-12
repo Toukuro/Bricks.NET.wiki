@@ -1,12 +1,9 @@
-# Loggerクラス (BricksCore)
-----
+# Loggerクラス（BricksCore）
 ## 定義
-    Public Class Logger
-
-## 概要
+  Public Class Logger
+## 説明
 このLoggerは、シンプルに指定したメッセージのみを出力する。
 OutputLogLevelプロパティにより、ログ出力レベルを指定することができ、指定したレベル以上のメッセージを出力する。
-
 設定可能な出力レベルは以下の通りで、列挙型OutputLevelEnumで定義している（括弧内は割り当て値）
 - All (0) - すべて出力
 - Debug (1) - デバッグ
@@ -16,27 +13,49 @@ OutputLogLevelプロパティにより、ログ出力レベルを指定するこ
 - Error (5) - エラー
 - Fatal (6) - 致命的エラー
 - None (9) - 出力なし
-
-#### クラス階層
-- <b>Logger</b>  
-    - [FormattedLogger](Logging.Logger.FormattedLogger)
-
-## コンストラクタ
-- [New](Logging.Logger.New)
-
+## クラス階層
+- <b>Logger</b>
+- [FormattedLogger](Logging.FormattedLogger)
+## クラスメソッド
+[New](#New) - コンストラクタ
 ## プロパティ
-- [OutputLevel](Logging.Logger.OutputLevel) - ログ出力レベルの参照と設定
-- [Accessor](Logging.Logger.Accessor) - ログ出力オブジェクトの参照と設定
-
+[OutputLevel](#OutputLevel) - 出力レベルの参照と設定
+[Accessor](#Accessor) - アクセサの参照と設定
 ## メソッド
-- [Info](Logging.Logger.Info) - 「情報」レベルでの出力
-- [Detail](Logging.Logger.Detail) - 「詳細」レベルでの出力
-- [Debug](Logging.Logger.Debug) - 「デバッグ」レベルでの出力
-- [Warning](Logging.Logger.Warning) - 「警告」レベルでの出力
-- [Error](Logging.Logger.Error) - 「エラー」レベルでの出力
-- [Fatal](Logging.Logger.Fatal) - 「致命的エラー」レベルでの出力
-- [Write](Logging.Logger.Write) - 出力レベル指定による出力
-
+[Info](#Info) - 「情報」レベルでの出力
 ## 参照
-- 列挙型：[OutputLevelEnum](Logging.OutputLevelEnum)
-- クラス：[LogAccessor](Logging.LogAccessor)
+----
+# New コンストラクタ
+## 定義
+ Public Sub New()
+ Public Sub New(iLogAccessor As LogAccessor)
+## パラメータ
+- iLogAccessor - ログ出力先となるアクセサを指定する
+## 説明
+１つ目の書式の場合、アクセサとしてNullAccessorを利用する。よってこの場合はなんらログ出力を行わない。
+２つ目の書式の場合、指定されたアクセサを利用して、ログの出力を行う。出力先はアクセサの実装による。
+## 参照
+- [LogAccesso](Logging.LogAccesso)
+----
+# OutputLevel プロパティ
+## 定義
+ Public Property OutputLevel As OutputLevelEnum = OutputLevelEnum.All
+## 説明
+ログ出力レベルの取得および設定を行う
+----
+# Accessor プロパティ
+## 定義
+ Public Property Accessor As LogAccessor
+## 説明
+ログ出力アクセサの取得および設定を行う
+----
+# Info メソッド
+## 定義
+ Public Overridable Sub Info(iMsgFormat As String, ParamArray iData() As Object)
+ Public Overridable Sub Info(iMessage As String, iException As Exception)
+## パラメータ
+- iMsgFormat - ログメッセージ（データ埋め込み可能）
+- iMessage - ログメッセージ
+- iData - 埋め込みデータ
+## 説明
+「情報」レベルでの出力を行う
