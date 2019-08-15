@@ -1,10 +1,11 @@
 # Loggerクラス（BricksCore）
 ## 定義
-    Public Class Logger
+     Public Class Logger
 
 ## 説明
 このLoggerは、シンプルに指定したメッセージのみを出力する。
 OutputLogLevelプロパティにより、ログ出力レベルを指定することができ、指定したレベル以上のメッセージを出力する。
+
 設定可能な出力レベルは以下の通りで、列挙型OutputLevelEnumで定義している（括弧内は割り当て値）
 - All (0) - すべて出力
 - Debug (1) - デバッグ
@@ -17,7 +18,7 @@ OutputLogLevelプロパティにより、ログ出力レベルを指定するこ
 
 ## クラス階層
 - <b>Logger</b>
-    - [FormattedLogger](Logging.FormattedLogger)
+     - [FormattedLogger](Logging.FormattedLogger)
 
 ## クラスメソッド
 - [New](#New) - コンストラクタ
@@ -30,13 +31,13 @@ OutputLogLevelプロパティにより、ログ出力レベルを指定するこ
 - [Info](#Info) - 「情報」レベルでの出力
 
 ## 参照
-
+- [LogAccessor](Logging.LogAccessor)
 ----
 コンストラクタ
 # New
 ## 定義
-    Public Sub New()
-    Public Sub New(iLogAccessor As LogAccessor)
+     Public Sub New()
+     Public Sub New(iLogAccessor As LogAccessor)
 
 ## パラメータ
 - iLogAccessor - ログ出力先となるアクセサを指定する
@@ -45,14 +46,11 @@ OutputLogLevelプロパティにより、ログ出力レベルを指定するこ
 １つ目の書式の場合、アクセサとしてNullAccessorを利用する。よってこの場合はなんらログ出力を行わない。
 ２つ目の書式の場合、指定されたアクセサを利用して、ログの出力を行う。出力先はアクセサの実装による。
 
-## 参照
-- [LogAccesso](Logging.LogAccesso)
-
 ----
 プロパティ
 # OutputLevel
 ## 定義
-    Public Property OutputLevel As OutputLevelEnum = OutputLevelEnum.All
+     Public Property OutputLevel As OutputLevelEnum = OutputLevelEnum.All
 
 ## 説明
 ログ出力レベルの取得および設定を行う
@@ -61,7 +59,7 @@ OutputLogLevelプロパティにより、ログ出力レベルを指定するこ
 プロパティ
 # Accessor
 ## 定義
-    Public Property Accessor As LogAccessor
+     Public Property Accessor As LogAccessor
 
 ## 説明
 ログ出力アクセサの取得および設定を行う
@@ -70,8 +68,8 @@ OutputLogLevelプロパティにより、ログ出力レベルを指定するこ
 メソッド
 # Info
 ## 定義
-    Public Overridable Sub Info(iMsgFormat As String, ParamArray iData() As Object)
-    Public Overridable Sub Info(iMessage As String, iException As Exception)
+     Public Overridable Sub Info(iMsgFormat As String, ParamArray iData() As Object)
+     Public Overridable Sub Info(iMessage As String, iException As Exception)
 
 ## パラメータ
 - iMsgFormat - ログメッセージ（データ埋め込み可能）
