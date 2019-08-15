@@ -4,7 +4,7 @@
 
 ## 説明 
 このLoggerは、シンプルに指定したメッセージのみを出力する。
-[OutputLogLevel](#OutputLogLevel) プロパティにより、ログ出力レベルを指定することができ、指定したレベル以上のメッセージを出力する。
+[OutputLogLevel](#OutputLevel) プロパティにより、ログ出力レベルを指定することができ、指定したレベル以上のメッセージを出力する。
 
 設定可能な出力レベルは、列挙型 [OutputLevelEnum](#OutputLevelEnum) で定義している。
 
