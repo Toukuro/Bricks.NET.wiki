@@ -109,3 +109,6 @@ CALLERキーワードで呼び出し元を表示する際に、StackTraceの情�
 
 ## 説明 
 機能的には [AddIgnoreClass](#AddIgnoreClass) と同じだが、指定したクラスからObjectクラス直下の親クラスまでを無視する対象として追加する。
+
+----
+*convert at 2019-08-17 11:57:17 by MarkdownConverter* 
