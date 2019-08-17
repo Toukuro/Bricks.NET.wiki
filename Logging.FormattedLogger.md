@@ -22,6 +22,7 @@
 ## メソッド 
 - [AddIgnoreClass](#AddIgnoreClass) - ログ出力先の呼び出し元として、無視するクラスを指定する
 - [AddIgnoreClassAndParent](#AddIgnoreClassAndParent) - 無視するクラスを指定する
+
 - [Info](Logging.Logger#Info) - 「情報」レベルでの出力
 - [Detail](Logging.Logger#Detail) - 「詳細」レベルでの出力
 - [Debug](Logging.Logger#Debug) - 「デバッグ」レベルでの出力
@@ -70,7 +71,7 @@
 
 本プロパティでは、以下の書式が初期値として設定されている。
 
-    "{TIMESTAMP} [{LOGLEVEL}] {CALLER} {MESSAGE}"
+     "{TIMESTAMP} [{LOGLEVEL}] {CALLER} {MESSAGE}"
 
 ----
 プロパティ
@@ -88,7 +89,7 @@
 ## 定義 
      Public Shared Sub AddIgnoreClass(iType As Type)
 
-*** style not defiend. [引数]
+## パラメータ 
 - iType - 無視する型
 
 ## 説明 
@@ -103,7 +104,7 @@ CALLERキーワードで呼び出し元を表示する際に、StackTraceの情�
 ## 定義 
      Public Shared Sub AddIgnoreClassAndParent(iType As Type)
 
-*** style not defiend. [引数]
+## パラメータ 
 - iType - 無視する型
 
 ## 説明 
