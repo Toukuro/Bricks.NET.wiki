@@ -8,7 +8,7 @@
 
 ## クラス階層 
 - [Logger](Logging.Logger)
-     - <b>FormattedLogger</b> Logging
+     - <b>FormattedLogger</b>
 
 ## クラスメソッド 
 - [New](Logging.Logger#New) - コンストラクタ
