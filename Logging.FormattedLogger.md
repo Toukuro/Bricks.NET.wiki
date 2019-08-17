@@ -22,7 +22,6 @@
 ## メソッド 
 - [AddIgnoreClass](#AddIgnoreClass) - ログ出力先の呼び出し元として、無視するクラスを指定する
 - [AddIgnoreClassAndParent](#AddIgnoreClassAndParent) - 無視するクラスを指定する
-
 - [Info](Logging.Logger#Info) - 「情報」レベルでの出力
 - [Detail](Logging.Logger#Detail) - 「詳細」レベルでの出力
 - [Debug](Logging.Logger#Debug) - 「デバッグ」レベルでの出力
