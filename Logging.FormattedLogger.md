@@ -69,7 +69,8 @@
 - CRLF - 改行文字を出力する
 
 本プロパティでは、以下の書式が初期値として設定されている。
-     "{TIMESTAMP} [{LOGLEVEL}] {CALLER} {MESSAGE}"
+
+    "{TIMESTAMP} [{LOGLEVEL}] {CALLER} {MESSAGE}"
 
 ----
 プロパティ
