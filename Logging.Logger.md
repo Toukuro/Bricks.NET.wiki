@@ -4,12 +4,12 @@
 
 ## 説明 
 このLoggerは、シンプルに指定したメッセージのみを出力する。
-[OutputLogLevel](#OutputLevel) プロパティにより、ログ出力レベルを指定することができ、指定したレベル以上のメッセージを出力する。
+[OutputLogLevel](#OutputLogLevel) プロパティにより、ログ出力レベルを指定することができ、指定したレベル以上のメッセージを出力する。
 
 設定可能な出力レベルは、列挙型 [OutputLevelEnum](#OutputLevelEnum) で定義している。
 
 ## クラス階層 
-- <b>Logger</b> Logging
+- <b>Logger</b>
      - [FormattedLogger](Logging.FormattedLogger)
 
 ## クラスメソッド 
@@ -196,3 +196,6 @@ Writeメソッド以外はこの定数を伴ってログメッセージの出力
 
 ## 説明 
 iLevelで指定したレベルでの出力を行う
+
+----
+*convert at 2019-08-17 11:57:17 by MarkdownConverter*
