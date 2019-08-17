@@ -81,7 +81,7 @@
 
 ## 説明 
 インスタンスの出力書式の参照と設定を行う。
-書式の設定については、.→ DefaultFormat を参照。
+書式の設定については、 [DefaultFormat](#DefaultFormat) を参照。
 
 ----
 メソッド
