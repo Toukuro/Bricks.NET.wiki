@@ -20,12 +20,12 @@
 - [Accessor](#Accessor) - アクセサの参照と設定
 
 ## メソッド 
-- [Info](#Info) - 「情報」レベルでの出力
-- [Detail](#Detail) - 「詳細」レベルでの出力
 - [Debug](#Debug) - 「デバッグ」レベルでの出力
-- [Warning](#Warning) - 「警告」レベルでの出力
+- [Detail](#Detail) - 「詳細」レベルでの出力
 - [Error](#Error) - 「エラー」レベルでの出力
 - [Fatal](#Fatal) - 「致命的エラー」レベルでの出力
+- [Info](#Info) - 「情報」レベルでの出力
+- [Warning](#Warning) - 「警告」レベルでの出力
 - [Write](#Write) - レベル指定での出力
 
 ## 参照 
